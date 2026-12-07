@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "summoners_gift",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": [
+    "${mod_author}"
+  ],
+  "contact": {
+    "homepage": "https://hybridlabs.net/",
+    "sources": "https://github.com/hybridlabs/summoners-gift",
+    "issues": "https://github.com/hybridlabs/summoners-gift/issues"
+  },
+  "license": "${license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      {
+        "value": "dev.hybridlabs.summonersgift.fabric.SummonersGiftFabric",
+        "adapter": "kotlin"
+      }
+    ]
+  },
+  "mixins": [
+    "summoners_gift.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "~${minecraft_version}",
+    "java": ">=${java_version}",
+    "fabricloader": ">=${fabric_loader_version}",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=${fabric_kotlin_version}",
+    "hapi": ">=${hapi_version}"
+  },
+  "suggests": {
+    "hybrid_aquatic": "*",
+    "fantastic_fishery": "*"
+  }
+}

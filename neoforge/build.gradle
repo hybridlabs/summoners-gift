@@ -1,0 +1,14 @@
+plugins {
+    id 'dev.hybridlabs.neoforge'
+    id 'org.jetbrains.kotlin.jvm'
+}
+
+dependencies {
+    implementation("dev.hybridlabs.hapi:hapi-neoforge-${minecraft_version}:${hapi_version}")
+    implementation "software.bernie.geckolib:geckolib-neoforge-${geckolib_version}"
+}
+
+publishMods.platforms.configureEach {
+    requires 'kotlin-for-forge', 'hybrid-api'
+    optional 'hybrid-aquatic', 'fantastic-fishery'
+}

@@ -1,0 +1,4 @@
+[submodule "hybrid-api"]
+	path = hybrid-api
+	url = https://github.com/hybridlabs/hybrid-api.git
+	branch = latest

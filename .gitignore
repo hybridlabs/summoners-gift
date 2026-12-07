@@ -1,0 +1,55 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+**/.cache
+
+# kotlin
+.kotlin/
+
+# Dev-run output: logs, crash dumps, world saves and per-machine configs. Regenerated on every
+# run and never useful in the repository.
+run/
+*/run/
+runs/
+*/runs/
+*.log
+hs_err_pid*.log
+replay_pid*.log
