@@ -1,0 +1,21 @@
+plugins {
+    id 'dev.hybridlabs.forge'
+    id 'org.jetbrains.kotlin.jvm'
+}
+
+jar {
+    manifest {
+        attributes 'MixinConfigs': "${mod_id}.mixins.json"
+    }
+}
+
+dependencies {
+    modImplementation("dev.hybridlabs.hapi:hapi-forge-${minecraft_version}:${hapi_version}")
+
+    modImplementation "software.bernie.geckolib:geckolib-forge-${geckolib_version}"
+}
+
+publishMods.platforms.configureEach {
+    requires 'kotlin-for-forge', 'hybrid-api'
+    optional 'hybrid-aquatic', 'fantastic-fishery'
+}

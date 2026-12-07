@@ -1,0 +1,16 @@
+plugins {
+    id 'dev.hybridlabs.fabric'
+    id 'org.jetbrains.kotlin.jvm'
+}
+
+dependencies {
+    implementation("dev.hybridlabs.hapi:hapi-common-${minecraft_version}:${hapi_version}")
+    modImplementation("dev.hybridlabs.hapi:hapi-fabric-${minecraft_version}:${hapi_version}")
+
+    modImplementation "software.bernie.geckolib:geckolib-fabric-${geckolib_version}"
+}
+
+publishMods.platforms.configureEach {
+    requires 'fabric-api', 'fabric-language-kotlin', 'hybrid-api'
+    optional 'hybrid-aquatic', 'fantastic-fishery'
+}

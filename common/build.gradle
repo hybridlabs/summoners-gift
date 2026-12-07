@@ -1,0 +1,10 @@
+plugins {
+    id 'dev.hybridlabs.common'
+    id 'org.jetbrains.kotlin.jvm'
+}
+
+dependencies {
+    implementation("dev.hybridlabs.hapi:hapi-common-${minecraft_version}:${hapi_version}")
+
+    implementation "software.bernie.geckolib:geckolib-forge-${geckolib_version}"
+}
