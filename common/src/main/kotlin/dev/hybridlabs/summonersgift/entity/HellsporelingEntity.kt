@@ -5,7 +5,7 @@ import net.minecraft.world.entity.ai.attributes.AttributeSupplier
 import net.minecraft.world.entity.ai.attributes.Attributes
 import net.minecraft.world.level.Level
 
-class SylvanEntity(type: EntityType<out SylvanEntity>, world: Level) :
+class HellsporelingEntity(type: EntityType<out HellsporelingEntity>, world: Level) :
     BaseMinionEntity(type, world){
 
     companion object {

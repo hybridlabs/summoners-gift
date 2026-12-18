@@ -20,6 +20,12 @@
         "value": "dev.hybridlabs.summonersgift.fabric.SummonersGiftFabric",
         "adapter": "kotlin"
       }
+    ],
+    "fabric-datagen": [
+      {
+        "value": "dev.hybridlabs.summonersgift.data.SummonersGiftDataGenerator",
+        "adapter": "kotlin"
+      }
     ]
   },
   "mixins": [

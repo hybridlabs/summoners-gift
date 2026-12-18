@@ -15,28 +15,42 @@ object SummonersGiftEntityTypes {
     val WICKLING = registerSummonableMinion(
         "wickling",
         ::WicklingEntity,
-        EntityDimensions.fixed(0.3f, 0.8f),
+        EntityDimensions.fixed(0.5f, 0.8f),
         WicklingEntity::createMobAttributes
     )
 
     val WARDWICK = registerSummonableMinion(
         "wardwick",
         ::WardwickEntity,
-        EntityDimensions.fixed(0.8f, 1.8f),
+        EntityDimensions.fixed(0.9f, 1.8f),
         WardwickEntity::createMobAttributes
     )
 
-    val SYLVAN = registerSummonableMinion(
-        "sylvan",
-        ::SylvanEntity,
-        EntityDimensions.fixed(0.3f, 0.8f),
-        SylvanEntity::createMobAttributes
+    val SPORELING = registerSummonableMinion(
+        "sporeling",
+        ::SporelingEntity,
+        EntityDimensions.fixed(0.5f, 0.8f),
+        SporelingEntity::createMobAttributes
+    )
+
+    val HELLSPORELING = registerSummonableMinion(
+        "hellsporeling",
+        ::HellsporelingEntity,
+        EntityDimensions.fixed(0.5f, 0.8f),
+        HellsporelingEntity::createMobAttributes
+    )
+
+    val PYGMY = registerSummonableMinion(
+        "pygmy",
+        ::PygmyEntity,
+        EntityDimensions.fixed(0.5f, 0.8f),
+        PygmyEntity::createMobAttributes
     )
 
     val TOTEM = registerSummonableMinion(
         "totem",
         ::TotemEntity,
-        EntityDimensions.fixed(0.8f, 1.8f),
+        EntityDimensions.fixed(0.9f, 1.8f),
         TotemEntity::createMobAttributes
     )
 

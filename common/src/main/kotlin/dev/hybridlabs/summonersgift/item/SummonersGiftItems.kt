@@ -14,7 +14,27 @@ import java.util.function.Supplier
 object SummonersGiftItems {
 
     val CANDELABRA = register("candelabra") {
-        SummoningStaffItem(SummonersGiftEntityTypes.SYLVAN.get(), Item.Properties())
+        SummoningStaffItem(SummonersGiftEntityTypes.WICKLING.get(), Item.Properties())
+    }
+
+    val SPORE_STAFF = register("spore_staff") {
+        SummoningStaffItem(SummonersGiftEntityTypes.SPORELING.get(), Item.Properties())
+    }
+
+    val HELLSPORE_STAFF = register("spore_staff") {
+        SummoningStaffItem(SummonersGiftEntityTypes.HELLSPORELING.get(), Item.Properties())
+    }
+
+    val SICKLE = register("sickle") {
+        SummoningStaffItem(SummonersGiftEntityTypes.HELLSPORELING.get(), Item.Properties())
+    }
+
+    val CHIEFTAIN_STAFF = register("chieftain_staff") {
+        SummoningStaffItem(SummonersGiftEntityTypes.HELLSPORELING.get(), Item.Properties())
+    }
+
+    val ANCHOR = register("anchor") {
+        SummoningStaffItem(SummonersGiftEntityTypes.HELLSPORELING.get(), Item.Properties())
     }
 
     fun register(id: String, item: Supplier<Item>): Supplier<Item> {
